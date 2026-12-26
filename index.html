@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Project Management Tool</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>📋 TaskFlow</h1>
+  <p>Project Management Tool</p>
+</header>
+
+<section class="project-box">
+  <input type="text" id="projectName" placeholder="Enter project name">
+  <button onclick="createProject()">Create Project</button>
+  <h2 id="currentProject">My Project</h2>
+</section>
+
+<section class="task-form">
+  <input type="text" id="taskTitle" placeholder="Enter task name">
+  <input type="text" id="assignee" placeholder="Assign to (name)">
+  <select id="priority">
+    <option>Low</option>
+    <option selected>Medium</option>
+    <option>High</option>
+  </select>
+  <button onclick="addTask()">+ Add Task</button>
+</section>
+
+<main class="board">
+  <div class="column">
+    <h3>📌 To Do (<span id="todoCount">0</span>)</h3>
+    <div id="todo"></div>
+  </div>
+  <div class="column">
+    <h3>⏳ In Progress (<span id="doingCount">0</span>)</h3>
+    <div id="doing"></div>
+  </div>
+  <div class="column">
+    <h3>✅ Done (<span id="doneCount">0</span>)</h3>
+    <div id="done"></div>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
